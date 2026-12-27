@@ -1,0 +1,19 @@
+<resources>
+  <string name="tcheru_check">Check with Tcheru</string>
+  <style name="TcheruCard" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:windowIsTranslucent">true</item>
+    <item name="android:windowBackground">@android:color/transparent</item>
+    <item name="android:backgroundDimEnabled">true</item>
+    <item name="android:backgroundDimAmount">0.5</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+  </style>
+  <style name="TcheruStop" parent="android:Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">@color/tcheru_stop</item>
+    <item name="android:statusBarColor">@color/tcheru_stop</item>
+    <item name="android:navigationBarColor">@color/tcheru_stop</item>
+    <item name="android:windowLightStatusBar">false</item>
+    <item name="android:windowLightNavigationBar">false</item>
+  </style>
+  <color name="tcheru_stop">#B8112B</color>
+</resources>

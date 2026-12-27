@@ -1,0 +1,6 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["mw.tcheru.guards.TcheruGuardsModule"]
+  }
+}
