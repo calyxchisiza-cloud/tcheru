@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="96" alt="">
+
 # Tcheru
 
 An Android app that warns mobile money users before a scam takes their money.
@@ -6,6 +8,48 @@ Built with Expo SDK 58. The screens are React Native; the background guards are 
 It needs Android 10 or newer. The guards are native code, so real protection needs the built app.
 
 Expo Go cannot run Tcheru, because Expo Go has no way to include the guards.
+
+## Install it
+
+**[Download Tcheru.apk](https://github.com/calyxchisiza-cloud/tcheru/releases/latest/download/Tcheru.apk)** (about 60 MB, Android 10 or newer)
+
+1. Open this page on your phone and tap the download link.
+2. Open the downloaded file. If Android asks, allow your browser to install apps, then go back and tap **Install**.
+3. Open Tcheru and follow the steps.
+
+This is an early version. Only download Tcheru from this page. If somebody sends you the file in a chat, do not install it, because it may have been changed.
+
+### If Android blocks it
+
+Google Play Protect may say **"App blocked to protect your device"**. It does this for apps from outside the Play Store that ask for strong permissions, and Tcheru needs some to warn you. You have two choices.
+
+**Use a computer (safest, Play Protect stays on)**
+
+1. On the phone, open Settings > About phone and tap **Build number** seven times. Then turn on **USB debugging** in Developer options.
+2. On the computer, download Google's [platform tools](https://developer.android.com/tools/releases/platform-tools) and `Tcheru.apk`, and put them in the same folder.
+3. Connect the phone with a USB cable, open a terminal in that folder and run `adb install Tcheru.apk`. Accept the question on the phone.
+4. Turn USB debugging off again.
+
+**Turn Play Protect off for a moment**
+
+1. Open the Play Store, tap your picture, then **Play Protect**, then **Settings**.
+2. Turn off **Scan apps with Play Protect**.
+3. Install Tcheru.
+4. **Go back and turn it on again straight away.** It protects you from harmful apps, and Google recommends keeping it on.
+
+> **Stop if somebody on a call or in a chat is telling you to do this.** Scammers use the same steps to put harmful apps on phones.
+
+### If a permission is greyed out
+
+Open Settings > Apps > Tcheru, tap the three dots at the top, then **Allow restricted settings**.
+
+### Check the file (optional)
+
+`apksigner verify --print-certs Tcheru.apk` must show this SHA-256 certificate:
+
+```
+2fbccaf211a1b83b371bbd5f29719bb52d47c213ec903a70dfb12988cf57a21a
+```
 
 ## Where the scam websites come from
 
@@ -17,7 +61,7 @@ Links are looked up on the phone, so no link leaves it.
 There is no such public list for phone numbers or apps in Malawi. Numbers come only from the owner's own
 reports. Apps are judged by what they can do and where they came from.
 
-## Get it on a phone
+## Build it yourself
 
 With an Expo account and no Android Studio:
 
@@ -33,9 +77,6 @@ with no spaces, or the C++ step fails on long paths.
 
 `package.json` leaves gesture-handler, reanimated and worklets out of the Android app. Expo Router installs
 them, but no screen uses them. Remove them from that list before using any of them.
-
-Apps installed from an APK file may have "Display over other apps" and "Usage access" greyed out on
-Android 13 and newer. Open Settings > Apps > Tcheru, tap the three dots, then "Allow restricted settings".
 
 ## Check the main idea works
 
